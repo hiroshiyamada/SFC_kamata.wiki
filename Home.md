@@ -1,6 +1,22 @@
 SFC蒲田チームのwikiです。
 ***
 
+## プログラム実行方法
+#### EV3への接続
+cloud9のターミナルから下記を実行。<br>
+パスワードはmaker。<br>
+`ssh robot@49.135.2.216`
+
+#### EV3へ送信
+ターミナルから下記のシェルスクリプトを実行<br>
+(例としてsound.pyを送信)<br>
+`./send.sh sound.py &`
+
+#### EV3へ送信してPythonプログラム実行
+ターミナルから下記のシェルスクリプトを実行<br>
+(例としてsound.pyを送信して実行)<br>
+`./send_and_run_python.sh sound.py &`
+
 ##  参考にしたURL
 #### ドキュメント
 * [Python-EV3公式ドキュメント](https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/stable/index.html)
