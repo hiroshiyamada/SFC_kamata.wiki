@@ -33,6 +33,7 @@ cloud9のターミナルから下記を実行。<br>
 * [信州大学のEV3関連の情報まとめページ](http://yakushi.shinshu-u.ac.jp/robotics/?EV3)
 * [EV3とWebカメラを接続したサンプルプログラム](https://qiita.com/murotani/items/9a1b121a4500faf9e0db)
 * [EV3のスピーカーをしゃべらせているサンプルプログラム](https://qiita.com/murotani/items/08818559b3fe3cf66e46)
+* [テンプレートマッチングのサンプル](https://www.tech-tech.xyz/archives/3065942.html)
 
 #### Tips
 * [標準出力・標準エラーを全てログに出力](https://qiita.com/okisanjp/items/4bdf009176ecae312f84)
