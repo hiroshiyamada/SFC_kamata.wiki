@@ -23,6 +23,10 @@ cloud9のターミナルから下記を実行。<br>
 (例としてsound.pyを送信して実行)<br><br>
 `./send_and_run_python.sh sound.py &`
 
+#### Pythonを実行してログと標準出力を保存する
+(例として sound.pyを実行)<br><br>
+python sound.py 2>&1 | tee log.txt
+
 ##  参考にしたURL
 #### ドキュメント
 * [Python-EV3公式ドキュメント](https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/stable/index.html)
