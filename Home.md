@@ -25,7 +25,7 @@ cloud9のターミナルから下記を実行。<br>
 
 #### Pythonを実行してログと標準出力を保存する
 (例として sound.pyを実行)<br><br>
-python sound.py 2>&1 | tee log.txt
+`python sound.py 2>&1 | tee log.txt`
 
 ##  参考にしたURL
 #### ドキュメント
