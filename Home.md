@@ -39,10 +39,13 @@ cloud9のターミナルから下記を実行。<br>
 * [EV3のスピーカーをしゃべらせているサンプルプログラム](https://qiita.com/murotani/items/08818559b3fe3cf66e46)
 * [テンプレートマッチングのサンプル](https://www.tech-tech.xyz/archives/3065942.html)
 
+#### 楽譜認識
+* [カメラで楽譜の種類と位置を特定して演奏する動画](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjwzcXZuIndAhWIFYgKHfaHDBEQwqsBMAB6BAgEEAQ&url=https%3A%2F%2Fvimeo.com%2F26712247&usg=AOvVaw160CaXUdU3Atwcjima5Wip)
+* [上の動画の論文](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&ved=2ahUKEwjpsurrtondAhVJE4gKHdOhD8MQFjANegQIAxAC&url=https%3A%2F%2Fipsj.ixsq.nii.ac.jp%2Fej%2Findex.php%3Faction%3Dpages_view_main%26active_action%3Drepository_action_common_download%26item_id%3D73698%26item_no%3D1%26attribute_id%3D1%26file_no%3D1%26page_id%3D13%26block_id%3D8&usg=AOvVaw0tmScQ3X_E-L24Dr4ejPhb)
+
+
 #### Tips
 * [標準出力・標準エラーを全てログに出力](https://qiita.com/okisanjp/items/4bdf009176ecae312f84)
 
 #### Wimax
 * [WimaxでのグローバルIP取得方法](http://rikei-iot.hatenablog.com/entry/2017/09/10/globalIP)
-
-
