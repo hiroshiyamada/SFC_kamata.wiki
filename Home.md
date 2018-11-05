@@ -57,3 +57,7 @@ cloud9のターミナルから下記を実行。<br>
 
 #### Wimax
 * [WimaxでのグローバルIP取得方法](http://rikei-iot.hatenablog.com/entry/2017/09/10/globalIP)
+
+#### yolo
+* [yolo論文要点(v1)](https://dev.classmethod.jp/machine-learning/research_paper_yolo/)
+* [yolo v3概要](http://pynote.hatenablog.com/entry/keras-yolov3-model-implementation#YOLOv3-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF)
