@@ -27,6 +27,12 @@ cloud9のターミナルから下記を実行。<br>
 (例として sound.pyを実行)<br><br>
 `python sound.py 2>&1 | tee log.txt`
 
+#### Darknet学習に必要な設定ファイル(YOLOV3)
+.data:クラス数、学習画像フォルダ、識別クラスのパスを指定(絶対パス)
+.cfg:ネットワークのアーキテクチャ
+.names:識別クラス(順番をアノテーションのidと合わせる必要あり。idは上から0,1...となる)
+学習画像フォルダ：画像(.jpg)とアノテーションデータ(.txt)。対応する画像とアノテーションは、同じ名前にする必要あり。
+
 ##  参考にしたURL
 #### ドキュメント
 * [Python-EV3公式ドキュメント](https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/stable/index.html)
