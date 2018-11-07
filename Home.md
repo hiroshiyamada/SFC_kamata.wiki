@@ -62,3 +62,4 @@ cloud9のターミナルから下記を実行。<br>
 * [オニギリとサンドウィッチ画像をyokoV3で学習させる方法](http://demura.net/misc/14458.html)
 * [機械学習のデータセット画像枚数を増やす方法](https://qiita.com/bohemian916/items/9630661cd5292240f8c7)
 * [BBox-label-toolの使い方](https://qiita.com/lnkusu/items/0073cb428bb1950d1e0c)
+* [BBox-label-toolの使い方その2](https://qiita.com/chimamedia/items/85259c5587171ad407a0)
