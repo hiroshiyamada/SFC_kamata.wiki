@@ -51,8 +51,8 @@ cloud9のターミナルから下記を実行。<br>
 
 #### 学習画像作成の流れ
 * (BBoxLabelTools)
-1. BBoxLabelツールでタグ付け
-入力は /Images/配下の画像
+1. BBoxLabelツールでタグ付け<br>
+入力は /Images/配下の画像<br>
 出力は /Labels/配下のラベル
 2. increase_picture.pyで画像を増やす<br>
 003とかで検索して4箇所のパスを変更する<br>
@@ -60,7 +60,7 @@ cloud9のターミナルから下記を実行。<br>
 出力は /Images/increase/配下の画像と、/training_images/配下のラベルの2種類
 
 3. convert.pyでYOLO用に画像変換<br>
-入力は /Images/increase/配下の画像と、/training_images/配下のラベルの2種類
+入力は /Images/increase/配下の画像と、/training_images/配下のラベルの2種類<br>
 出力は 
 変更箇所は、
 mypath
