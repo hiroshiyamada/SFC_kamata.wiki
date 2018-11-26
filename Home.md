@@ -55,8 +55,7 @@ cloud9のターミナルから下記を実行。<br>
 2. convert.pyでYOLO用に画像変換
 3. increase_picture.pyで画像を増やす<br>
    003とかで検索して4箇所のパスを変更する
-4. cat_yamada.sh　でラベルを結合<br>
-以降は
+4. cat_yamada.sh　でラベルを結合<br><br>
 `/home/sfc_kamata/work/SFC_kamata/darknet_update/cfg/tulip_many` に移動
 * (darknet_update)
 5. pathList.shで学習画像のパスリストを作成
