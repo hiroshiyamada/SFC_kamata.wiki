@@ -53,12 +53,12 @@ cloud9のターミナルから下記を実行。<br>
 * (BBoxLabelTools)
 1. BBoxLabelツールでタグ付け
 
-2. convert.pyでYOLO用に画像変換
-
-3. increase_picture.pyで画像を増やす<br>
+2. increase_picture.pyで画像を増やす<br>
 003とかで検索して4箇所のパスを変更する<br>
 入力は /Images/配下の画像と、/Labels/配下のラベルの2種類<br>
 出力は /Images/increase/配下の画像と、/training_images/配下のラベルの2種類
+
+3. convert.pyでYOLO用に画像変換
 
 4. cat_yamada.sh　でラベルを結合<br><br>
 `/home/sfc_kamata/work/SFC_kamata/darknet_update/cfg/tulip_many` に移動
