@@ -7,7 +7,7 @@ SFC蒲田チームのwikiです。
 ## 学習画像作成の流れ
 * (歪み補正)
 0. images_transform.pyで撮影した画像を歪み補正する <br>
-入力は /images/配下のRasPIで撮影した画像
+入力は /images/配下のRasPIで撮影した画像<br>
 出力は /images/transformed/配下の歪み補正された画像
 
 * (BBoxLabelTools)
