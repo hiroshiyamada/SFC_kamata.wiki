@@ -41,7 +41,7 @@ h <br>
 出力は 学習画像のパスが記載されたtulip_many_images.txt<br>
 ソースコードのrm_listに学習から除外したい画像を記載する。<br>
 
-## 学習画像管理ルール
+## 学習結果管理ルール
 * /backup/配下にフォルダを作成し、yolo-obj_class4_final.weightsを格納する。
 * weight_memo.txtにどの学習画像を利用したweightsなのか記載する。
 
