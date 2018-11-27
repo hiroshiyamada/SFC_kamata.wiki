@@ -62,7 +62,7 @@ cloud9のターミナルから下記を実行。<br>
 3. convert.pyでYOLO用に画像変換<br>
 入力は /training_images/配下のラベル<br>
 出力は /Images/increase/配下のラベル<br>
-変更箇所は、
+変更箇所は、<br>
 mypath <br> 
 outpath <br>
 cls_id <br>
