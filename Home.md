@@ -69,7 +69,7 @@ cls_id (0から始まるクラスid) <br>
 w <br>
 h <br>
 
-4. cat_yamada.sh　でラベルを結合<br><br>
+4. cat_yamada.sh　でラベルを結合<br>
 入力は /Images/increase/配下のラベル<br>
 出力は /out/配下の結合されたラベル<br>
 
