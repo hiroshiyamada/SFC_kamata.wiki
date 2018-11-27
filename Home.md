@@ -1,7 +1,7 @@
 SFC蒲田チームのwikiです。
 ***
 
-### ポートマッピング表
+## ポートマッピング表
 <img width="790" alt="2018-11-27 9 48 26" src="https://user-images.githubusercontent.com/1706103/49051101-a88a0a80-f229-11e8-9178-87c4d608ecba.png">
 
 ## 学習画像作成の流れ
