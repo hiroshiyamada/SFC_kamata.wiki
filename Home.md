@@ -76,7 +76,7 @@ h <br>
 `/home/sfc_kamata/work/SFC_kamata/darknet_update/cfg/tulip_many` に移動
 
 * (darknet_update)
-5. pathList.shで学習画像のパスリストを作成
+5. pathList.shで学習画像のパスリストを作成<br>
 入力は /img/配下の jpg画像<br>
 出力は 学習画像のパスが記載されたtulip_many_images.txt<br>
 ソースコードのrm_listに学習から除外したい画像を記載する。<br>
