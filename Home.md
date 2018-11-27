@@ -71,6 +71,9 @@ h <br>
 
 4. cat_yamada.sh　でラベルを結合<br><br>
 `/home/sfc_kamata/work/SFC_kamata/darknet_update/cfg/tulip_many` に移動
+入力は /Images/increase/配下のラベル<br>
+出力は /out/配下の結合されたラベル
+
 * (darknet_update)
 5. pathList.shで学習画像のパスリストを作成
 
