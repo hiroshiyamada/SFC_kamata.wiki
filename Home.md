@@ -53,6 +53,11 @@ cloud9のターミナルから下記を実行。<br>
 <img width="790" alt="2018-11-27 9 48 26" src="https://user-images.githubusercontent.com/1706103/49051101-a88a0a80-f229-11e8-9178-87c4d608ecba.png">
 
 #### 学習画像作成の流れ
+* (歪み補正)
+0. images_transform.pyで撮影した画像を歪み補正する <br>
+入力は /images/配下のRasPIで撮影した画像
+出力は /images/transformed/配下の歪み補正された画像
+
 * (BBoxLabelTools)
 1. BBoxLabelツールでタグ付け<br>
 入力は /Images/配下の画像<br>
