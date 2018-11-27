@@ -1,6 +1,50 @@
 SFC蒲田チームのwikiです。
 ***
 
+### ポートマッピング表
+<img width="790" alt="2018-11-27 9 48 26" src="https://user-images.githubusercontent.com/1706103/49051101-a88a0a80-f229-11e8-9178-87c4d608ecba.png">
+
+## 学習画像作成の流れ
+* (歪み補正)
+0. images_transform.pyで撮影した画像を歪み補正する <br>
+入力は /images/配下のRasPIで撮影した画像
+出力は /images/transformed/配下の歪み補正された画像
+
+* (BBoxLabelTools)
+1. BBoxLabelツールでタグ付け<br>
+入力は /Images/配下の画像<br>
+出力は /Labels/配下のラベル
+2. increase_picture.pyで画像を増やす<br>
+003とかで検索して4箇所のパスを変更する<br>
+入力は /Images/配下の画像と、/Labels/配下のラベルの2種類<br>
+出力は /Images/increase/配下の画像と、/training_images/配下のラベルの2種類
+
+3. convert.pyでYOLO用に画像変換<br>
+入力は /training_images/配下のラベル<br>
+出力は /Images/increase/配下のラベル<br>
+変更箇所は5箇所。<br>
+mypath <br> 
+outpath <br>
+cls_id (0から始まるクラスid) <br>
+w <br>
+h <br>
+
+4. cat_yamada.sh　でラベルを結合<br>
+入力は /Images/increase/配下のラベル<br>
+出力は /out/配下の結合されたラベル<br>
+
+`/home/sfc_kamata/work/SFC_kamata/darknet_update/cfg/tulip_many` に移動
+
+* (darknet_update)
+5. pathList.shで学習画像のパスリストを作成<br>
+入力は /img/配下の jpg画像<br>
+出力は 学習画像のパスが記載されたtulip_many_images.txt<br>
+ソースコードのrm_listに学習から除外したい画像を記載する。<br>
+
+## 学習画像管理ルール
+* /backup/配下にフォルダを作成し、yolo-obj_class4_final.weightsを格納する。
+* weight_memo.txtにどの学習画像を利用したweightsなのか記載する。
+
 ## プログラム実行方法
 #### EV3のIP設定
 EV3のIPは毎回変わるので、その日の初めに設定する。
@@ -48,51 +92,6 @@ cloud9のターミナルから下記を実行。<br>
 #### 楽譜認識
 * [カメラで楽譜の種類と位置を特定して演奏する動画](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjwzcXZuIndAhWIFYgKHfaHDBEQwqsBMAB6BAgEEAQ&url=https%3A%2F%2Fvimeo.com%2F26712247&usg=AOvVaw160CaXUdU3Atwcjima5Wip)
 * [上の動画の論文](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&ved=2ahUKEwjpsurrtondAhVJE4gKHdOhD8MQFjANegQIAxAC&url=https%3A%2F%2Fipsj.ixsq.nii.ac.jp%2Fej%2Findex.php%3Faction%3Dpages_view_main%26active_action%3Drepository_action_common_download%26item_id%3D73698%26item_no%3D1%26attribute_id%3D1%26file_no%3D1%26page_id%3D13%26block_id%3D8&usg=AOvVaw0tmScQ3X_E-L24Dr4ejPhb)
-
-#### ポートマッピング表
-<img width="790" alt="2018-11-27 9 48 26" src="https://user-images.githubusercontent.com/1706103/49051101-a88a0a80-f229-11e8-9178-87c4d608ecba.png">
-
-#### 学習画像作成の流れ
-* (歪み補正)
-0. images_transform.pyで撮影した画像を歪み補正する <br>
-入力は /images/配下のRasPIで撮影した画像
-出力は /images/transformed/配下の歪み補正された画像
-
-* (BBoxLabelTools)
-1. BBoxLabelツールでタグ付け<br>
-入力は /Images/配下の画像<br>
-出力は /Labels/配下のラベル
-2. increase_picture.pyで画像を増やす<br>
-003とかで検索して4箇所のパスを変更する<br>
-入力は /Images/配下の画像と、/Labels/配下のラベルの2種類<br>
-出力は /Images/increase/配下の画像と、/training_images/配下のラベルの2種類
-
-3. convert.pyでYOLO用に画像変換<br>
-入力は /training_images/配下のラベル<br>
-出力は /Images/increase/配下のラベル<br>
-変更箇所は5箇所。<br>
-mypath <br> 
-outpath <br>
-cls_id (0から始まるクラスid) <br>
-w <br>
-h <br>
-
-4. cat_yamada.sh　でラベルを結合<br>
-入力は /Images/increase/配下のラベル<br>
-出力は /out/配下の結合されたラベル<br>
-
-`/home/sfc_kamata/work/SFC_kamata/darknet_update/cfg/tulip_many` に移動
-
-* (darknet_update)
-5. pathList.shで学習画像のパスリストを作成<br>
-入力は /img/配下の jpg画像<br>
-出力は 学習画像のパスが記載されたtulip_many_images.txt<br>
-ソースコードのrm_listに学習から除外したい画像を記載する。<br>
-
-#### 学習画像管理ルール
-* /backup/配下にフォルダを作成し、yolo-obj_class4_final.weightsを格納する。
-* weight_memo.txtにどの学習画像を利用したweightsなのか記載する。
-
 
 #### Tips
 * [標準出力・標準エラーを全てログに出力](https://qiita.com/okisanjp/items/4bdf009176ecae312f84)
