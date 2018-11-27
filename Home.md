@@ -50,7 +50,7 @@ cloud9のターミナルから下記を実行。<br>
 * [上の動画の論文](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&ved=2ahUKEwjpsurrtondAhVJE4gKHdOhD8MQFjANegQIAxAC&url=https%3A%2F%2Fipsj.ixsq.nii.ac.jp%2Fej%2Findex.php%3Faction%3Dpages_view_main%26active_action%3Drepository_action_common_download%26item_id%3D73698%26item_no%3D1%26attribute_id%3D1%26file_no%3D1%26page_id%3D13%26block_id%3D8&usg=AOvVaw0tmScQ3X_E-L24Dr4ejPhb)
 
 #### ポートマッピング表
-
+![ポートマッピング](<img width="782" alt="2018-11-26 10 04 45" src="https://user-images.githubusercontent.com/1706103/49050890-de7abf00-f228-11e8-929c-e2864856747d.png">)
 
 #### 学習画像作成の流れ
 * (BBoxLabelTools)
